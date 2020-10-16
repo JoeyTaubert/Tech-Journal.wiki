@@ -1,7 +1,7 @@
 # Welcome to the Tech-Journal wiki!
 Thanks for visiting my tech journal! On this wiki I document my labs and writings for computing courses at Champlain College. Disclosure: I am not an expert in these fields (yet), and this page only echos the assignments I have submitted.
 
-## SYS-140
+## SYS-140 Labs
 ### Lab 0
 In this lab, I added a VPN to my windows desktop, and used windows RDP to connect to the SKIFF workstation assigned to me.
 
@@ -19,3 +19,16 @@ In this lab, I got to look at multiple hard drives, both hard disk and solid sta
 
 ### Lab 5
 In this lab, we are allowed a soft $1,000 spending limit to build a PC. I specified mine that it would be able to stream and play video games. The parts in my list include a AMD CPU, liquid cooler, ASUS motherboard, 32 GB of RAM (2x16), 1 500GB SSD and 1 2TB HDD, GeForce RTX 2060 with 6MB of cache, an ATX case, a 750W PSU, and Windows 10 Home 64-bit. I found amazon.com, newegg.com, and walmart.com helpful.
+
+## SYS-140 Reading Journals
+### Reading Journal Week 1
+
+### Reading Journal Week 2
+
+### Reading Journal Week 3
+
+### Reading Journal Week 4
+
+### Reading Journal Week 5
+
+### Reading Journal Week 6
