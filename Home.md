@@ -22,13 +22,16 @@ In this lab, we are allowed a soft $1,000 spending limit to build a PC. I specif
 
 ## SYS-140 Reading Journals
 ### Reading Journal Week 1
+This week, we learned about the different number systems commonly used in computing. Binary (base 2) is comprised of 1s and 0s that is easily readable by computers. The base 10 system is what most of us are used to, and it is easy to compute with as a human. Hexadecimal (base 16) allows us to have 16 characters to represent data meaning we are able to represent many more values with less characters in hex.
 
 ### Reading Journal Week 2
-
+This week we learned a lot about processors and motherboards, along with some basic learning of cache memory and chipsets. We also learned about the graphics processing unit (GPU) and different computer cooling solutions such as a fan and heatsink or liquid cooling.
+ 
 ### Reading Journal Week 3
+This week we learned about memory. We learned how it is allocated to programs and that we can use the Task Manager to see statistics like which programs are utilizing the most memory or CPU resources.
 
 ### Reading Journal Week 4
+This week, we learned about storage. We learned about hard disk drives (HDDs), solid state drives (SSDs), hybrid drives, and the different methods of fault tolerance, such as error checking. We also learned about RAID and how it can be used to provide information assurance through methods such as mirroring (RAID 1) or parity (RAID 5), or increase usability with striping (RAID 0).
 
 ### Reading Journal Week 5
-
-### Reading Journal Week 6
+This week, we learned a lot about different design environments, such as industrial, CAD, virtualization, thick and thin clients, etc, for computers and how this effects usability and troubleshooting. 
