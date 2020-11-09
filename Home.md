@@ -46,3 +46,9 @@ This week, we learned about storage. We learned about hard disk drives (HDDs), s
 
 ### Reading Journal Week 5
 This week, we learned a lot about different design environments, such as industrial, CAD, virtualization, thick and thin clients, etc, for computers and how this effects usability and troubleshooting. 
+
+### Reading Journal Week 6
+
+### Reading Journal Week 8
+
+### Reading Journal Week 9
