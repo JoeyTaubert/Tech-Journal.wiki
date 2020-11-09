@@ -20,6 +20,17 @@ In this lab, I got to look at multiple hard drives, both hard disk and solid sta
 ### Lab 5
 In this lab, we are allowed a soft $1,000 spending limit to build a PC. I specified mine that it would be able to stream and play video games. The parts in my list include a AMD CPU, liquid cooler, ASUS motherboard, 32 GB of RAM (2x16), 1 500GB SSD and 1 2TB HDD, GeForce RTX 2060 with 6MB of cache, an ATX case, a 750W PSU, and Windows 10 Home 64-bit. I found amazon.com, newegg.com, and walmart.com helpful.
 
+### Lab 6
+
+### Lab 7 
+
+### Lab 8a
+How to use the nslookup and traceroute commands (say what they do, and provide a general example of what the command would look like when entered)
+If you do not have specific instructions on how to use the ping command in your tech journal entry from Lab #0, be sure to include them here!
+
+### Lab 8b
+
+
 ## SYS-140 Reading Journals
 ### Reading Journal Week 1
 This week, we learned about the different number systems commonly used in computing. Binary (base 2) is comprised of 1s and 0s that is easily readable by computers. The base 10 system is what most of us are used to, and it is easy to compute with as a human. Hexadecimal (base 16) allows us to have 16 characters to represent data meaning we are able to represent many more values with less characters in hex.
