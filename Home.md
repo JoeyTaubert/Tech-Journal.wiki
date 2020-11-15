@@ -21,14 +21,20 @@ In this lab, I got to look at multiple hard drives, both hard disk and solid sta
 In this lab, we are allowed a soft $1,000 spending limit to build a PC. I specified mine that it would be able to stream and play video games. The parts in my list include a AMD CPU, liquid cooler, ASUS motherboard, 32 GB of RAM (2x16), 1 500GB SSD and 1 2TB HDD, GeForce RTX 2060 with 6MB of cache, an ATX case, a 750W PSU, and Windows 10 Home 64-bit. I found amazon.com, newegg.com, and walmart.com helpful.
 
 ### Lab 6
+In this lab, we used different software provided by SisInternals. Specifically, we used the Process Explorer, Autoruns, and Disk Utilities programs. We learned that the difference between "Private Bytes" and "Working Set" 
+What the difference between the "Private Bytes" and "Working Set" of a process is that private bytes are the bytes actually allocated to the program, the wroking set is non-paged private bytes and refers to the total physical memory. We learned you can open the command prompt in File Explorer by typing "cmd" into the path box. We ran the Disk Utilities program by using the command **du –c “c:\Program Files\*”**, where the -c handle prints the output in .csv format, and the -l handle allows us to see different level directories with their paths and sizes organized neatly. 
 
 ### Lab 7 
+In this lab, we explored windows accessibility options. We used the Ease of Access menu in settings to apply different settings to our Windows machines. We changed text size by going to Ease of Access > Display > Make Text Bigger in the Settings app. In the Ease of Access menu, you can scroll down to "Color Filters" to apply a filter or high contrast. If you scroll down even further, you will find "Keyboard" where you can turn on Sticky Keys. In the top right of this window, you can click on "Language and keyboard settings" to add a new keyboard layout. 
+
+### Lab 7b 
+In this lab, we set up our own Linux virtual machine. I downloaded VMWare to achieve this. We downloaded an .iso file that we were able to link to the program so we all could have the same VM. 
 
 ### Lab 8a
-How to use the nslookup and traceroute commands (say what they do, and provide a general example of what the command would look like when entered)
-If you do not have specific instructions on how to use the ping command in your tech journal entry from Lab #0, be sure to include them here!
+In this lab I utilized some command line utilities such as **nslookup**, **ping**, and **tracert**. I used the **nslookup champlain.edu** command to find the IP address of the Champlain web server. I also used the **tracert 208.115.107.132** command to see the router hops a packet takes to get from my IP address to the Champlain web server. I used **ping 208.115.107.132** to verify I had connectivity to the webserver first. 
 
 ### Lab 8b
+In this lab, we utilized the TCP-View and whois tools from SysInternals. I ran the TCP-View executable program and it began to show me all of the current connections the computer had established. It gave me information like, process name, the path to where the executable is, PID, remote address, bytes recieved, etc. To use the whois tool, I ran the **whois champlain.edu** command in the command prompt. This output information such as the administrative contact, technical contact, the primary name server, when the domain expires, etc. 
 
 
 ## SYS-140 Reading Journals
@@ -48,7 +54,10 @@ This week, we learned about storage. We learned about hard disk drives (HDDs), s
 This week, we learned a lot about different design environments, such as industrial, CAD, virtualization, thick and thin clients, etc, for computers and how this effects usability and troubleshooting. 
 
 ### Reading Journal Week 6
+This week, we learned about the different administrative tools that can help you troubleshoot a computer. We learned about tools like the recovery console and the task manager, and a few troubleshooting commands like the **bootrec** command.
 
 ### Reading Journal Week 8
+This week we learned all about input and output methods. We learned about character vs. block I/O and which I/O polling method is appropriate for each device. We also learned about serial vs. parallel transmission.
 
 ### Reading Journal Week 9
+This week, we learned about networking topologies and addressing. We also learned about the OSI and TCP/IP models and how they relate to our understanding of networks. We learned about MAC, IPv4, and IPv6 addresses and how they are structured and used. We also did some troubleshooting using the **ping** and **tracert** commands.
