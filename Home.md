@@ -66,9 +66,9 @@ This week, we learned about networking topologies and addressing. We also learne
 ### Lab 1-1
 In this lab I used **ipconfig** and **ipconfig /all** to determine my IP address, subnet mask, default gateway, MAC address, and DNS servers. I also used **ping** to check connectivity, along with **tracert** and **nslookup** utilities. 
 
-**ipconfig** command is used to display the IP information from your ethernet adapters. You use it by typing **ipconfig** into the command line. You can use the **ipconfig /all** command to display more information.  
-**ping** is used to verify connectivity to another device. You use it by typing **ping (IP or URL)** at the command prompt.  
-**tracert** verifies connectivity to another device by displaying the router hops that the packet takes on its trip. You can use it by typing **tracert (IP or URL)** into the command prompt.  
-**nslookup** is used to display information about a specific domain name. To use it, type **nslookup (domain URL)** into the command prompt.   
+**ipconfig** command is used to display the IP information from your ethernet adapters. You use it by typing **ipconfig** into the command line. You can use the **ipconfig /all** command to display more information. <br />
+**ping** is used to verify connectivity to another device. You use it by typing **ping (IP or URL)** at the command prompt. <br />
+**tracert** verifies connectivity to another device by displaying the router hops that the packet takes on its trip. You can use it by typing **tracert (IP or URL)** into the command prompt. <br />
+**nslookup** is used to display information about a specific domain name. To use it, type **nslookup (domain URL)** into the command prompt. <br />
 
 You can open the command prompt in Windows 10 by typing **cmd** into the search box.
