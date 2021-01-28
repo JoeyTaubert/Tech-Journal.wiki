@@ -61,3 +61,5 @@ This week we learned all about input and output methods. We learned about charac
 
 ### Reading Journal Week 9
 This week, we learned about networking topologies and addressing. We also learned about the OSI and TCP/IP models and how they relate to our understanding of networks. We learned about MAC, IPv4, and IPv6 addresses and how they are structured and used. We also did some troubleshooting using the **ping** and **tracert** commands.
+
+## NET-150
