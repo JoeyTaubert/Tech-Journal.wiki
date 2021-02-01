@@ -72,3 +72,7 @@ In this lab I used **ipconfig** and **ipconfig /all** to determine my IP address
 **nslookup** is used to display information about a specific domain name. To use it, type **nslookup (domain URL)** into the command prompt. <br />
 
 You can open the command prompt in Windows 10 by typing **cmd** into the search box.
+
+### Lab 2-1
+In this lab I set up a basic network with switches and PCs. I configured the IP information on two of the end devices and got a successful ping. I used the Device-Type selection box to deploy devices. By selecting the lightning icon, I can find an assortment of cables to connect the devices. I used copper straight through cables to connect the PCs to the switches by selecting the cable, selecting the desired port on the first device, and selecting the desired port on the second device. On a Packet Tracer PC, you can find the command line interface by clicking on the PC, going to the "Desktop" tab, and selecting "Command Prompt."
+
