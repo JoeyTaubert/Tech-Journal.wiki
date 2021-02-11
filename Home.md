@@ -78,3 +78,10 @@ In this lab I set up a basic network with switches and PCs. I configured the IP 
 
 ### Lab 2-2
 In this lab I used Wireshark to view ICMP packets and collect MAC address information. I selected the Wifi interface because I was using wifi. I applied a ICMP filter to Wireshark so that it was easy to view the packets I needed. The MAC addresses are found under the Ethernet II frame, however it is important to view both the request and reply packets to find the correct MAC address. I used the **ipconfig /all** command and **ping**. 
+
+### Lab 3-1
+In this lab I used Wireshark to analyze what an ARP packet contains. I opened an admin command prompt by using the search bar to search for "cmd" and then performing a right-click and selecting "Run as Administrator." I cleared the arp cache using the command **netsh interface ip delete arpcache**. In Wireshark, I filtered the output to solely ARP packets by typing "arp" into the filter. It was important to make sure to click the red button to stop the capture after the ping goes through.
+
+### Lab 3-2
+In this lab I used Packet Tracer to set up a simple network with a switch and 4 PCs. I assigned IP and MAC addresses by clicking the desired PC and using the IP configuration tab. I entered admin mode on the switch by typing **en** short for **enable**. I found the mac address table by typing **show mac-address-table** in admin mode.
+
