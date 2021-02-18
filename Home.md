@@ -85,3 +85,6 @@ In this lab I used Wireshark to analyze what an ARP packet contains. I opened an
 ### Lab 3-2
 In this lab I used Packet Tracer to set up a simple network with a switch and 4 PCs. I assigned IP and MAC addresses by clicking the desired PC and using the IP configuration tab. I entered admin mode on the switch by typing **en** short for **enable**. I found the mac address table by typing **show mac-address-table** in admin mode.
 
+### Lab 4-1
+In this lab I observed how a layer 3 switch routed an ICMP packet between networks. I set the gateway address in the IP Configuration tab in Packet Tracer. You need to set up the ip address of the interfaces by selecting them in the Config tab or using the global configuration command in the CLI, **ip address [ip addr] [mask]**. On the right side of Packet Tracer, you can switch between realtime and simulation modes, which change how you view the packets traveling the network. You are able to capture network traffic in simulation mode, and apply protocol filters using the "Edit Filters" option.
+
