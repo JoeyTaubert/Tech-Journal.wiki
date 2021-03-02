@@ -93,3 +93,6 @@ In this lab I practiced converting decimal IPs into binary. To convert an octet 
 
 ### Lab 5-2
 In this lab, I practiced subnetting a /24 network into multiple /27 networks. To subnet the network, I use a notepad doc or physical paper to write down the starting network and mask in both dotted decimal and binary. Then, I determine how many networks I need and how many bits I need to take. In this case I needed to make 6 networks. Taking 1 bit from the host portion would give us 2 subnets, 2 bits would give us 4 subnets, and 3 bits would give us 8 subnets (2^(borrowed host bits) = total subnets). 2^(host bits) gives us the distance between network addresses of each subnet, and if we subtract 2 then we get the total amount of usable IP addresses on one subnet. You can determine the broadcast address of a subnet by looking at its network address, finding the highest usable IP address, and the broadcast address will be the very next address. 
+
+### Lab 6-1
+In this lab, I used a /24 network to create 4 /26 networks. If you want to create X amount of subnets, you need to take "n" number of host bits so that 2^n >= X. 
