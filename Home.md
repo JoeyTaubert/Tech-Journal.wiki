@@ -96,3 +96,6 @@ In this lab, I practiced subnetting a /24 network into multiple /27 networks. To
 
 ### Lab 6-1
 In this lab, I used a /24 network to create 4 /26 networks. If you want to create X amount of subnets, you need to take "n" number of host bits so that 2^n >= X. 
+
+### Lab 6-2
+In this lab, I used the addressing from lab 6-1 to actually configure end devices and a router in packet tracer. I found it easiest to set up the router through the command line.
