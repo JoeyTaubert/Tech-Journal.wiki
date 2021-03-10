@@ -99,3 +99,6 @@ In this lab, I used a /24 network to create 4 /26 networks. If you want to creat
 
 ### Lab 6-2
 In this lab, I used the addressing from lab 6-1 to actually configure end devices and a router in packet tracer. I found it easiest to set up the router through the command line.
+
+### Lab 7-1
+In this lab, I used the windows traceroute command to analyze the route and hops a packet took.
