@@ -109,3 +109,7 @@ In this lab, I set up basic static routing on a router with reference static rou
 ### Lab 9-2
 In this lab, I made and configured a network using a single address pool. This pool was 154.103.16.0/21, which has a range from 154.103.16.0-154.103.23.255. I was able to divide this into four /23 networks, each capable of supporting 510 hosts. When a router receives a packet, it looks at the IP information it contains, specifically the destination network. It then references its routing table to determine where to forward the packet. If there is a corresponding entry in the table, the packet is successfully forwarded. If there is no entry, it will drop the packet and an error is returned to the source. 
 
+### Lab 10-1
+In this lab, I configured RIPv2 dynamic routing across a 3 router network on Packet Tracer. I had to enable RIPv2 by entering the correct configuration mode with the **router rip** command entered in global config mode. Then use the command **version 2** to enable RIPv2. A RIP enabled router should advertise its directly connected networks. To advertise a network, you use the command **network [network addr]**. To view the PDU details in Simulation Mode, you can click on the packet you want in the list on the right side of the screen, or on the envelope traversing the network.
+
+### Lab 10-2
