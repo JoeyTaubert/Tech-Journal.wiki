@@ -118,3 +118,5 @@ In this lab, I configured a network using the address pool of 182.150.12.0/21. I
 ### Lab 11-1
 In this lab, I configured three VLANs across three switches so that devices of the same VLAN could communicate across the switches. You can create a VLAN in the config tab of PT by entering the desired name, VLAN number, and clicking the "Add" button. You can also use the CLI to create a vlan by typing **vlan [number]** in global config mode. You can set a switch to access or trunk mode by going to the interface configuration mode of the desired interface, and then using the command **switchport mode (access/trunk)**. 
 
+### Lab 11-2
+In this lab, I connected a router that had pre-configured subinterfaces to act as default gateways for the VLANs I set up in lab 11-1. For devices on different VLANs to ping one another, there must be a router or routing protocol in place to route packets between VLANs, along with proper trunk links.
