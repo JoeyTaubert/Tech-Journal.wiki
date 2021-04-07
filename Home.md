@@ -114,3 +114,7 @@ In this lab, I configured RIPv2 dynamic routing across a 3 router network on Pac
 
 ### Lab 10-2
 In this lab, I configured a network using the address pool of 182.150.12.0/21. I subnetted this pool into a few different sized networks, and configured them across two routers so that they were able to communicate using the RIPv2 routing protocol. You can find the routing table of a router by issuing the **show ip route** command at privileged exec or "enable" mode. 
+
+### Lab 11-1
+In this lab, I configured three VLANs across three switches so that devices of the same VLAN could communicate across the switches. You can create a VLAN in the config tab of PT by entering the desired name, VLAN number, and clicking the "Add" button. You can also use the CLI to create a vlan by typing **vlan [number]** in global config mode. You can set a switch to access or trunk mode by going to the interface configuration mode of the desired interface, and then using the command **switchport mode (access/trunk)**. 
+
