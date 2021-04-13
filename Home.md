@@ -120,3 +120,6 @@ In this lab, I configured three VLANs across three switches so that devices of t
 
 ### Lab 11-2
 In this lab, I connected a router that had pre-configured subinterfaces to act as default gateways for the VLANs I set up in lab 11-1. For devices on different VLANs to ping one another, there must be a router or routing protocol in place to route packets between VLANs, along with proper trunk links.
+
+### Lab 12-1
+In this lab, I used a GUI interface on a wireless router to configure an access point for 3 laptops to connect to. I then configured two ports on a router and a web server IP so that the laptops could reach the web server. 
