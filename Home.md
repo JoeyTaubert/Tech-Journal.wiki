@@ -124,6 +124,6 @@ In this lab, I connected a router that had pre-configured subinterfaces to act a
 ### Lab 12-1
 In this lab, I used a GUI interface on a wireless router to configure an access point for 3 laptops to connect to. I then configured two ports on a router and a web server IP so that the laptops could reach the web server. 
 
-## SYS-140 Labs
+## SYS-255 Labs
 ### Lab 01
 In this lab,
