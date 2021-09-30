@@ -1,0 +1,1 @@
+[Home](https://github.com/JoeyTaubert/Tech-Journal/wiki/Home)
