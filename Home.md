@@ -5,4 +5,4 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 [SYS-140/NET-150](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
 
-[SYS-255](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS255)
+[SYS-255](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-255)
