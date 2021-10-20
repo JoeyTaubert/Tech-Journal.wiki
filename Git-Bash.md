@@ -8,7 +8,7 @@ I then navigate to the directory where the files I want to push are located. I c
 
 Next, I issue the **git commit -m 'message related to the change'**. 
 
-Finally I use **git push -u origin main*. This will copy the files from the local directory and push to GitHub. 
+Finally I use **git push -u origin main**. This will copy the files from the local directory and push to GitHub. 
 
 **NOTE THIS IS NOT A GUIDE FOR SETTING UP THE REPOSITORY**
 
