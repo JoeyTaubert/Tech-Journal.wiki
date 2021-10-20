@@ -2,13 +2,21 @@
 ___
 For this example I will be using the directories I created for SYS-255. I have directories for weeks 01-15 with subdirectories in each called "class" and "homework". 
 
-First, open Git Bash using the Windows search bar. 
+*Ensure the files are in the correct local directory that reflects where it will be on GitHub*
 
-I then navigate to the directory where the files I want to push are located. I can use **git add (file path)** to add a file or **git add .** to add all files to the next commit.
+For this example, I copied a powershell script *parseLogs.ps1* to *C:\Users\joey.taubert-adm\DNE-255\Week08\homework*.
+
+Open Git Bash using the Windows search bar. 
+
+I then navigate to the directory where the files I want to push are located using **cd**. 
+
+I can use **git add (file path)** to add a file or **git add .** to add all files to the next commit.
 
 Next, I issue the **git commit -m 'message related to the change'**. 
 
 Finally I use **git push -u origin main**. This will copy the files from the local directory and push to GitHub. 
+
+Enter the passphrase for the key.
 
 **NOTE THIS IS NOT A GUIDE FOR SETTING UP THE REPOSITORY**
 
