@@ -23,7 +23,7 @@ Enter the passphrase for the key.
 Reference: [datacamp.com](https://www.datacamp.com/community/tutorials/git-push-pull)
 
 
-
+___
 
 To clone a repository:
 
