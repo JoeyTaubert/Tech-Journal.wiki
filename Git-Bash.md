@@ -21,3 +21,18 @@ Enter the passphrase for the key.
 **NOTE THIS IS NOT A GUIDE FOR SETTING UP THE REPOSITORY**
 
 Reference: [datacamp.com](https://www.datacamp.com/community/tutorials/git-push-pull)
+
+
+
+
+To clone a repository:
+
+Retrieve the HTTPS clone link from GitHub.
+
+Go to GitBash.
+
+Execute _git clone (link)_.
+
+Log in via web browser.
+
+Done!
