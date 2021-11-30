@@ -42,3 +42,5 @@ You can also use an SSH key to do this.
 Generate key on workstation.
 Add to github.
 Then you can clone the repository
+
+[Reference](https://medium.com/@sangeethkumar.tvm.kpm/how-to-connect-your-github-repository-using-ssh-key-fcfbf0d62eb6)
