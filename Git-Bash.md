@@ -36,3 +36,9 @@ Execute _git clone (link)_.
 Log in via web browser.
 
 Done!
+
+You can also use an SSH key to do this.
+
+Generate key on workstation.
+Add to github.
+Then you can clone the repository
