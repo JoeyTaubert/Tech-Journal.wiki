@@ -40,7 +40,11 @@ Done!
 You can also use an SSH key to do this.
 
 Generate key on workstation.
-Add to github.
-Then you can clone the repository
+
+Add to github settings.
+
+Then you can clone the repository (git clone (URL from github).
+
+Enter passphrase.
 
 [Reference](https://medium.com/@sangeethkumar.tvm.kpm/how-to-connect-your-github-repository-using-ssh-key-fcfbf0d62eb6)
