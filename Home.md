@@ -8,3 +8,7 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 [SYS-255](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-255)
 
 [SYS-265](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-265)
+
+[SEC-300]()
+
+[NET-330](https://github.com/JoeyTaubert/Tech-Journal/wiki/NET-330)
