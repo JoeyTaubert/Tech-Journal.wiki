@@ -13,4 +13,4 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 ## Tools
 
-[GitBash]()
+[GitBash](https://github.com/JoeyTaubert/Tech-Journal/wiki/Git-Bash)
