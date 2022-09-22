@@ -5,3 +5,6 @@ Intro to Cybercrime
 Kleopatra -
 
 GPG - 
+
+7-Zip -
+CRC SHA function
