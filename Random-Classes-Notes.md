@@ -8,6 +8,8 @@ CRC SHA function
 
 010 Hex Editor - 
 
+X-Ways - 
+
 
 ## Information Assurance - SEC-345
 
