@@ -14,6 +14,10 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 ### SEC
 
+[SEC-345](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-345)
+
+[SEC-350](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-350)
+
 ### SYS
 
 [SYS-140/NET-150](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
