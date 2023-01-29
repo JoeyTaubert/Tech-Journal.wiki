@@ -29,3 +29,5 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 ## Tools
 
 [GitBash](https://github.com/JoeyTaubert/Tech-Journal/wiki/Git-Bash)
+
+[Random Class Notes w/ Tools](https://github.com/JoeyTaubert/Tech-Journal/wiki/Random-Classes-Notes)
