@@ -1,4 +1,4 @@
-### Pushing Files to GitHub Using Git Bash
+# Pushing Files to GitHub Using Git Bash (Windows)
 ___
 For this example I will be using the directories I created for SYS-255. I have directories for weeks 01-15 with subdirectories in each called "class" and "homework". 
 
@@ -48,3 +48,24 @@ Then you can clone the repository (git clone (URL from github).
 Enter passphrase.
 
 [Reference](https://medium.com/@sangeethkumar.tvm.kpm/how-to-connect-your-github-repository-using-ssh-key-fcfbf0d62eb6)
+___ 
+# Push files to GitHub using Git (Linux)
+
+1. Install Git on your box
+<pre>
+apt get update
+apt install git -y
+</pre>
+2. Create an RSA keypair
+<pre>
+ssh-keygen
+</pre>
+3. Copy the /home/user/.ssh/id_rsa.pub text
+4. Go to GitHub repository settings
+5. Click "Add deploy key" 
+6. Copy in the key 
+7. Check on "Allow write permissions" and then OK
+8. Click on the "Code" section
+9. Click on the green "<> Code" dropdown
+10. Copy the "SSH" tab
+11. On the linux device, run <code>git clone git@github.com...</code>
