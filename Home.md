@@ -5,7 +5,8 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 ### FOR
 
 [FOR-120](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR-120)
-<br>[FOR-310](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR%E2%80%90310)
+
+[FOR-310](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR%E2%80%90310)
 
 ### NET
 
@@ -16,6 +17,8 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 ### SEC
 
 [SEC-345](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-345)
+
+[SEC-335]()
 
 [SEC-350](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-350)
 
