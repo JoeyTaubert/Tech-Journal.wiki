@@ -18,7 +18,7 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 [SEC-345](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-345)
 
-[SEC-335]()
+[SEC-335](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC%E2%80%90335)
 
 [SEC-350](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-350)
 
