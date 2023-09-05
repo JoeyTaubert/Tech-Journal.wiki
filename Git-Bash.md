@@ -69,3 +69,9 @@ ssh-keygen
 9. Click on the green "<> Code" dropdown
 10. Copy the "SSH" tab
 11. On the linux device, run <code>git clone git@github.com...</code>
+
+# Pushing Files
+1. First time, run <code>git config --global user.name "(username)"</code> and <code>git config --global user.email "(email)"</code>.
+2. Use <code>git add (file/directory)</code>. Optionally, can use <code>git add .</code> to add all files.
+3. Run a <code>git commit -m "Message"</code>
+4. Finally, run <code>git push</code>
