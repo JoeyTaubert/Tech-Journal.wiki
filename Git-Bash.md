@@ -49,7 +49,7 @@ Enter passphrase.
 
 [Reference](https://medium.com/@sangeethkumar.tvm.kpm/how-to-connect-your-github-repository-using-ssh-key-fcfbf0d62eb6)
 ___ 
-# Push files to GitHub using Git (Linux)
+# Clone Repo using Git (Linux)
 
 1. Install Git on your box
 <pre>
