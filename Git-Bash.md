@@ -75,3 +75,6 @@ ssh-keygen
 2. Use <code>git add (file/directory)</code>. Optionally, can use <code>git add .</code> to add all files.
 3. Run a <code>git commit -m "Message"</code>
 4. Finally, run <code>git push</code>
+
+
+# Reconsiling Conflicts
