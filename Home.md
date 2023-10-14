@@ -12,7 +12,7 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 ### NET
 
-[SYS-140/NET-150](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
+[NET-150 - Network Fundamentals](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
 
 [NET-330 - Network Design](https://github.com/JoeyTaubert/Tech-Journal/wiki/NET-330)
 
@@ -26,7 +26,7 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 ### SYS
 
-[SYS-140/NET-150](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
+[SYS-140 - Systems Fundamentals](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
 
 [SYS-255 - Sysadmin and Network Services I](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-255)
 
