@@ -78,3 +78,5 @@ ssh-keygen
 
 
 # Reconsiling Conflicts
+## Large File Issues
+[medium.com](https://medium.com/analytics-vidhya/tutorial-removing-large-files-from-git-78dbf4cf83a)
