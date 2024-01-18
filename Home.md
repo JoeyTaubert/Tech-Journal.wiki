@@ -1,4 +1,4 @@
-# Welcome to the Tech-Journal wiki!
+# Welcome to my Tech Journal!
 Thanks for visiting my tech journal! On this wiki I document my labs and writings for computing courses at Champlain College. __Disclosure:__ I am not an expert in these fields (yet), and this page only echoes the assignments I have submitted.
 
 ## Coursework
