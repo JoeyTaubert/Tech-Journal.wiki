@@ -10,7 +10,7 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 [FOR-310 - Mobile Forensics](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR%E2%80%90310)
 
-[FOR-350 - Malware Analysis and Incident Response](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR-350)
+[FOR-350 - Malware Analysis and Incident Response](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR%E2%80%90350)
 
 ### NET
 
