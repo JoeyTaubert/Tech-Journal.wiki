@@ -36,7 +36,7 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 [SYS-265 - Sysadmin and Network Services II](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-265)
 
-[SYS-360 - Cloud Administration and Deployment](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-360)
+[SYS-360 - Cloud Administration and Deployment](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS%E2%80%90360)
 
 ## Tools
 
