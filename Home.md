@@ -26,7 +26,7 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 [SEC-350 - Enterprise Network Security Controls](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-350)
 
-[SEC-480 - DevOps](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-480)
+[SEC-480 - DevOps](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC%E2%80%90480)
 
 ### SYS
 
