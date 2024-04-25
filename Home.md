@@ -10,6 +10,8 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 [FOR-310 - Mobile Forensics](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR%E2%80%90310)
 
+[FOR-350 - Malware Analysis and Incident Response](https://github.com/JoeyTaubert/Tech-Journal/wiki/FOR-350)
+
 ### NET
 
 [NET-150 - Network Fundamentals](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
@@ -24,6 +26,8 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 
 [SEC-350 - Enterprise Network Security Controls](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-350)
 
+[SEC-480 - DevOps](https://github.com/JoeyTaubert/Tech-Journal/wiki/SEC-480)
+
 ### SYS
 
 [SYS-140 - Systems Fundamentals](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-140-NET-150)
@@ -31,6 +35,8 @@ Thanks for visiting my tech journal! On this wiki I document my labs and writing
 [SYS-255 - Sysadmin and Network Services I](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-255)
 
 [SYS-265 - Sysadmin and Network Services II](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-265)
+
+[SYS-360 - Cloud Administration and Deployment](https://github.com/JoeyTaubert/Tech-Journal/wiki/SYS-360)
 
 ## Tools
 
